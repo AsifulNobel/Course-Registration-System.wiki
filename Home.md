@@ -2,7 +2,7 @@
 ## To-do's
 
 - [ ] Fix beep maker with a thread
-- [ ] Implement observer patter
+- [ ] Implement observer pattern
 - [ ] Create a database (mySQL)
 - [ ] Link database with JDBC
 - [ ] Instead of factory, use the database
